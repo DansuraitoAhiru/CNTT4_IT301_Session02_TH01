@@ -1,15 +1,6 @@
 
 """Chương trình menu dòng lệnh cho bưu cục GHTK. Chạy: python main.py"""
-
-from don_hang import (
-    make_orders,
-    money,
-    format_order,
-    total_cod,
-    find_order,
-    add_order,
-    count_by_district
-)
+from don_hang import make_orders, money, format_order, total_cod, find_order, add_order, count_by_district
 
 
 def show_menu():
